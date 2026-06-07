@@ -1,13 +1,46 @@
-node_modules
-package-lock.json
+```
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
 .env
-data/data.json
-data
-caches
-logs/
+.env.local
+.env.*
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
 *.log
-pkg_dist/*
-pkg_dist/
-.idea
-/public/dist
-.vscode
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.coverage
+htmlcov/
+.coverage.*
+.cache
+.pytest_cache/
+.mypy_cache/
+
+# Distribution
+*.tar.gz
+*.whl
+*.zip
+
+# Project specific
+gpt2api/__pycache__/
+```
